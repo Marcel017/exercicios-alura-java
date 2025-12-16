@@ -1,4 +1,4 @@
-publick class mediaNotas {
+public class mediaNotas {
     public static main(Strin[] args) {
 
     }
